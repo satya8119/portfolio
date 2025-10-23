@@ -1,0 +1,327 @@
+
+.navbar {
+    background-color: white;
+    top: 10px;
+    width: 100%;
+     align-items: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    flex-direction: coulmn;
+  }
+  /* Logo styling */
+  .logo {
+    font-weight: bold;
+    font-size: 1.5rem;
+    color: #333;
+  }
+  .resume{  
+background-color: #831bcd;
+    padding: 10px 20px;
+    border-radius: 5px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+  }
+  body{
+    font-family:'poppins', sans-serif;
+    background-color: #f0f2f5;
+    color:#333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+ header,footer{
+    background: linear-gradient(to right, #831bcd, #f96205);
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+ }
+hr{
+    width: 50%;
+    margin: 20pxauto;
+    border-top: 1px solid #ccc;
+}
+h1,h2{
+    font-weight: 700;
+}
+p{
+    font-weight: 400;
+}
+a{
+    color: #007bff;
+    text-decoration: none;
+}
+a:hover{
+    color: #0056b3;
+    text-decoration: underline;
+}
+header{
+    background: linear-gradient(to right, #831bcd,#f96205);
+    color: #fff;
+    padding: 40px 0;
+    text-align: center;
+}
+section{
+    padding: 20px;
+    text-align: center;
+}
+img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    object-fit: cover;
+}
+#projects {
+  padding: 40px 20px;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.projects-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.project-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 20px;
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+}
+
+.project-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.project-card h3 {
+  margin-top: 15px;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.project-card p {
+  color: #555;
+  font-size: 0.95rem;
+  margin: 10px 0 15px;
+}
+
+.project-card a {
+  text-decoration: none;
+  color: white;
+  background-color: blueviolet;
+  padding: 8px 16px;
+  border-radius: 5px;
+  font-weight: bold;
+  display: inline-block;
+  transition: background-color 0.3s;
+}
+
+.project-card a:hover {
+  background-color: #0057b3b3;
+}
+
+a{
+    margin: 5px 0;
+}
+a:hover{
+    color: #0056b3;
+}
+.fas, .fab{
+    margin-right: 1px;
+    color: inherit;
+}
+.icon-link{
+    display: inline-block;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    color: #fff;
+    font-size: 24px;
+    line-height: 60px;
+
+    transition:transform 0.3s ease;
+}
+.email-icon{
+    background-color: #dd4b39;
+}
+.linkedin-icon{
+    background-color: #0e76a8;
+}
+.naukari-icon{
+    background-color: #007bff;
+}
+.icon-link:hover{
+    transform: scale(1.1);
+    color: #fff;
+}
+.skill {
+  margin-bottom: 20px;
+}
+
+.skill label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.progress-bar {
+  width: 100%;
+  background-color: #f1f1f1;
+  border-radius: 20px;
+  overflow: hidden;
+  height: 15px;
+  text-align: center;
+}
+
+.progress {
+  height: 100%;
+  background: linear-gradient(to right, #831bcd,#f96205);
+  color: white;
+  text-align: center;
+  padding-right: 10px;
+  line-height: 15px;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 20px 0 0 20px;
+}
+
+ul{
+    list-style-type: none;
+    padding: 0;
+    text-align: center;
+}
+ul li{
+    display: inline-block;
+    background: #f0f2f5;
+    padding: 10px 15px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin: 0 5px;
+}
+
+.skills-list{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap:30px;
+}
+.skills-list li{
+    list-style-type: none;
+    background: #f0f2f5;
+    padding: 10px 15px;
+    border-radius: 5px;
+    box-shadow:0 2px 4px rgba(0,0,0,0.1);
+    animation: bounce 1s infinite alternate; /*Apply bounce animation*/
+}
+form{
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #fff;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+form-group{
+    align-items: flex-start;
+    margin-bottom: 5px;
+}
+form-group label{
+    margin-bottom: 5px;
+}
+
+form input[type="text"],
+form input[type="email"],
+form textarea {
+width: 90%;
+padding: 10px;
+border: 1px solid #ccc;
+border-radius: 5px;
+margin: 5px 0;
+}
+ form button{
+     background-image: linear-gradient(to right, #831bcd,#f96205);
+     color: #fff;
+     border: none;
+     border-radius: 5px;
+     cursor: pointer;
+     font-size: 18px;
+     width: 300px;
+     height: 40px;
+    text-align: center;
+    box-shadow: none;
+}
+form button:hover{
+    background-image: linear-gradient(to right,#f96205 #831bcd);
+}
+/* Resposive Design Adjutment for smaller devicees*/
+@media only screen and(max-width: 768px){
+    .skills-list{
+  flex-direction: column;
+    }
+}
+@media  only screen and(max-width:480px){
+    header,footer{
+        padding: 15px; /* Adjusts padding for smaller screens*/
+    }
+    
+    section,form{
+        width: calc(100%-20px); /* Adjust width to ensure spcaing */
+        margin: 10px auto;
+    }
+    .icon-link {
+        width: 40px;
+        height: 40px;
+        margin: 0 5px ;
+    }
+    h1,h2{
+        font-size: 16px;
+    }
+}
+@keyframes bounce{
+    from{
+        transform: translateY(0);
+    }
+    to{
+        transform: translateY(-10px);
+    }
+}
+.horizontal-scrool{
+    overflow-x: flex;/* display icons in a row*/
+    width: 100%; /**occupy full width of the scrren*/
+}
+.icon-container{
+    display: flex;
+    animation: scrollAnimation 10s linear infinite;
+    width: max-content;
+}
+.icon-container img{
+    width: 60px;
+    height: 60px;
+    margin-right: 20px;
+}
+footer{
+    background: linear-gradient(to right, #831bcd,#f96205);
+    color: #fff;
+    padding: 40px 0;
+    text-align: center;
+}
+@keyframes scrollAnimation{
+    0%{
+        transform: translateX(100vw);
+    }
+    100%{
+        transform: translateX(-100%);
+    }
+}
